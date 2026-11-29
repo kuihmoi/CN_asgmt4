@@ -47,8 +47,6 @@ README.md
    py -3 dashboard_server.py
    ```
 
-```
-
 ## System Preview
 
 ![Cold-Chain Agentic AI SOC Dashboard](assets/dashboard-preview.png)
