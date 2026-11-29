@@ -13,6 +13,10 @@ Cold-chain storage facilities—such as chilled vaccine and food warehouses—de
 - **Node-Aware Stateful Blocking:** Tracks `blocked_nodes` `(ip, port, node_id)` and `flagged_node_ids` so rogue commands are dropped while normal `TELEMETRY` from the sensor continues.
 - **Agentic AI + Heuristic Fallback:** Uses `gemini-3.5-flash-lite` when an API key is configured, and automatically falls back to `heuristic_soc_agent()` when no key is set or a quota/network limit is hit.
 
+## System Workflow
+
+![Cold-Chain Agentic AI SOC Workflow](assets/workflow.png)
+
 ## Protocol Architecture (UDP & TCP)
 
 - **UDP (`127.0.0.1:9005`):** Carries `TELEMETRY` packets from `sensor_node.py` and `COMMAND` packets from `rogue_injector.py`.
@@ -21,6 +25,7 @@ Cold-chain storage facilities—such as chilled vaccine and food warehouses—de
 
 ## Repository Structure
 
+```text
 coldchain-ai-soc/
 ├── gateway_server.py
 ├── dashboard_server.py
@@ -31,6 +36,7 @@ packets/
 └── rogue_injector.py
 .gitignore
 README.md
+```
 
 ## How to Run & Test
 
@@ -40,6 +46,10 @@ README.md
    cd C:\Users\qmiza\CN_asgmt4\coldchain-ai-soc
    py -3 dashboard_server.py
    ```
+
+```
+
 ## System Preview
 
 ![Cold-Chain Agentic AI SOC Dashboard](assets/dashboard-preview.png)
+```
