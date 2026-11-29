@@ -52,4 +52,3 @@ README.md
 ## System Preview
 
 ![Cold-Chain Agentic AI SOC Dashboard](assets/dashboard-preview.png)
-```
